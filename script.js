@@ -16,12 +16,12 @@ const progressBar = document.getElementById("progress");
 
 const quizQuestions = [
   {
-    question: "What is the capital of France?",
+    question: "What is shaurya's age"?",
     answers: [
-      { text: "London", correct: false },
-      { text: "Berlin", correct: false },
-      { text: "Paris", correct: true },
-      { text: "Madrid", correct: false },
+      { text: "9", correct: false },
+      { text: "8", correct: false },
+      { text: "10", correct: true },
+      { text: "5", correct: false },
     ],
   },
   {
